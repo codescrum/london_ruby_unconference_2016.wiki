@@ -28,7 +28,7 @@ Some people have proposed session ideas already, we'll list them here:
 * 
 
 ## Where is the venue?
-The venue is at:
+The venue is 5 min walk from Liverpool Street Train Station, exit through Exchange Square on the Northern side.
 
 [The Hackney House](https://www.google.co.uk/maps/place/Hackney+House/@51.522877,-0.0828407,17z/data=!4m13!1m7!3m6!1s0x48761cb035f7ce05:0x7164bd76f21931c7!2sHackney+House!3b1!8m2!3d51.522877!4d-0.080652!3m4!1s0x48761cb035f7ce05:0x7164bd76f21931c7!8m2!3d51.522877!4d-0.080652),
 25-27 Curtain Road, 
