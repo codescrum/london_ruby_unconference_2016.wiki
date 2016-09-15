@@ -30,8 +30,12 @@ Some people have proposed session ideas already, we'll list them here:
 ## Where is the venue?
 The venue is at:
 
+The Hackney House
+25-27 Curtain Road
+London, EC2A 3LT
+
 ## Where do I sign up?
-You can book tickets [here]
+[You can book tickets here](https://www.eventbrite.com/e/london-ruby-unconference-tickets-27663867372?ref=github)
 
 ## Do you have a code of conduct?
 Absolutely, we are using the ... code of conduct, which you can find [here]
