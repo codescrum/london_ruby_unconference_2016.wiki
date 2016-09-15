@@ -30,7 +30,7 @@ Some people have proposed session ideas already, we'll list them here:
 ## Where is the venue?
 The venue is at:
 
-The Hackney House
+[The Hackney House](http://hackneyhouse.london)
 25-27 Curtain Road
 London, EC2A 3LT
 
