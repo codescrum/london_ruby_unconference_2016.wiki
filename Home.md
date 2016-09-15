@@ -24,7 +24,10 @@ These aren't rules, per se, but they are things that you should expect:
 * _Expect_ to have to explain the 'why', and to talk about the meta around things that you may take for granted in your usual workplace/community
 
 ## What will we talk about?
+We expect to have at lest 16 sessions.
+
 Some people have proposed session ideas already, we'll list them here:
+* [The Crystal Programming Language](http://crystal-lang.org)
 * 
 
 ## Where is the venue?
