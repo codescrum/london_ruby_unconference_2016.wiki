@@ -27,8 +27,8 @@ These aren't rules, per se, but they are things that you should expect:
 We expect to have at lest 16 sessions.
 
 Some people have proposed session ideas already, we'll list them here:
-* [The Crystal Programming Language](http://crystal-lang.org)
-* 
+* [The Crystal Programming Language](http://crystal-lang.org), proposed by Eleanor McHugh.
+* Understanding Ruby Code, proposed by John Cinnamond. 
 
 ## Where is the venue?
 The venue is 5 min walk from Liverpool Street Train Station, exit through Exchange Square on the Northern side.
