@@ -37,6 +37,10 @@ London, EC2A 3LT
 ## Where do I sign up?
 [You can book tickets here](https://www.eventbrite.com/e/london-ruby-unconference-tickets-27663867372?ref=github)
 
+## Social Networks?
+
+Use the twitter tag #lrun for tweets related to the unconference.
+
 ## Do you have a code of conduct?
 Absolutely!
 ### Code of conduct
