@@ -47,7 +47,7 @@ The suggested schedule is:
 
 09.15 - 10.00 Registration
 
-10.00 - 11.00 Agenda Creation
+10.00 - 11.00 Welcome Session and Scheduling 
 
 11.00 - 12.00 Attendee-lead sessions (1 to 4)
 
@@ -59,7 +59,7 @@ The suggested schedule is:
 
 16.00 - 16.45 Attendee-lead sessions (13 to 16)
 
-17.00 - 18.00 Session Summary Sharing & Event Close 
+17.00 - 18.00 Round-Up
 
 18.00 - 20.00 Drinks 
  
