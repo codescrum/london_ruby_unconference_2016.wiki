@@ -38,9 +38,7 @@ Some people have already proposed session ideas. We'll list them here:
 * Reactive frameworks, for example, the [Volt Framework](http://voltframework.com/)
 * Microservices architectures with Ruby
 * Internet of Things with Ruby
- 
-Domain-Driven Design, 
-Internet of Things, etc
+* Domain-Driven Design with Ruby
 
 ## Where is the venue?
 The venue is 5 min walk from Liverpool Street Train Station, exit through Exchange Square on the Northern side.
