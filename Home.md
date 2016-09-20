@@ -40,6 +40,26 @@ The venue is 5 min walk from Liverpool Street Train Station, exit through Exchan
 25-27 Curtain Road, 
 London, EC2A 3LT
 
+## Event Schedule
+
+We plan to have four rooms where we can have discussions for the topics suggested by the attendees.
+The suggested schedule is:
+
+09.15 - 10.00 Registration
+
+10.00 - 11.00 Agenda Creation
+11.00 - 12.00 Attendee-lead sessions #1, #2, #3, #4
+
+12.00 - 14.00 Lunch Break
+
+14.00 - 14.45 Attendee-lead sessions #5, #6, #7, #8
+15.00 - 15.45 Attendee-lead sessions #9, #10, #11, #12 
+16.00 - 16.45 Attendee-lead sessions #13, #14, #15, #16
+
+17.00 - 18.00 Session Summary Sharing & Event Close 
+
+18.000 - 20.00 Drinks 
+ 
 ## Where do I sign up?
 [You can book tickets here](https://www.eventbrite.com/e/london-ruby-unconference-tickets-27663867372?ref=github)
 
