@@ -48,13 +48,13 @@ The suggested schedule is:
 09.15 - 10.00 Registration
 
 10.00 - 11.00 Agenda Creation
-11.00 - 12.00 Attendee-lead sessions #1, #2, #3, #4
+11.00 - 12.00 Attendee-lead sessions (1 to 4)
 
 12.00 - 14.00 Lunch Break
 
-14.00 - 14.45 Attendee-lead sessions #5, #6, #7, #8
-15.00 - 15.45 Attendee-lead sessions #9, #10, #11, #12 
-16.00 - 16.45 Attendee-lead sessions #13, #14, #15, #16
+14.00 - 14.45 Attendee-lead sessions (5 to 8)
+15.00 - 15.45 Attendee-lead sessions (9 to 12) 
+16.00 - 16.45 Attendee-lead sessions (13 to 16)
 
 17.00 - 18.00 Session Summary Sharing & Event Close 
 
