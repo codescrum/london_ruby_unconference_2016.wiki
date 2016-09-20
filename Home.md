@@ -61,7 +61,7 @@ The suggested schedule is:
 
 17.00 - 18.00 Session Summary Sharing & Event Close 
 
-18.000 - 20.00 Drinks 
+18.00 - 20.00 Drinks 
  
 ## Where do I sign up?
 [You can book tickets here](https://www.eventbrite.com/e/london-ruby-unconference-tickets-27663867372?ref=github)
