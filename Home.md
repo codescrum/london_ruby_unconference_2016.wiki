@@ -53,6 +53,7 @@ The suggested schedule is:
 12.00 - 14.00 Lunch Break
 
 14.00 - 14.45 Attendee-lead sessions (5 to 8)
+
 15.00 - 15.45 Attendee-lead sessions (9 to 12) 
 16.00 - 16.45 Attendee-lead sessions (13 to 16)
 
