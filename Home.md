@@ -48,6 +48,7 @@ The suggested schedule is:
 09.15 - 10.00 Registration
 
 10.00 - 11.00 Agenda Creation
+
 11.00 - 12.00 Attendee-lead sessions (1 to 4)
 
 12.00 - 14.00 Lunch Break
