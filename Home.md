@@ -54,7 +54,8 @@ The suggested schedule is:
 
 14.00 - 14.45 Attendee-lead sessions (5 to 8)
 
-15.00 - 15.45 Attendee-lead sessions (9 to 12) 
+15.00 - 15.45 Attendee-lead sessions (9 to 12)
+
 16.00 - 16.45 Attendee-lead sessions (13 to 16)
 
 17.00 - 18.00 Session Summary Sharing & Event Close 
