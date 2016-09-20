@@ -29,9 +29,18 @@ Reconnecting and reigniting the London Ruby community
 ## What will we talk about?
 We expect to have at lest 16 sessions.
 
-Some people have proposed session ideas already, we'll list them here:
+Some people have already proposed session ideas. We'll list them here:
+
 * [The Crystal Programming Language](http://crystal-lang.org), proposed by Eleanor McHugh.
 * Understanding Ruby Code, proposed by John Cinnamond. 
+* [The Elixir Programming Language](http://elixir-lang.org/)
+* Functional programming in Ruby
+* Reactive frameworks, for example, the [Volt Framework](http://voltframework.com/)
+* Microservices architectures with Ruby
+* Internet of Things with Ruby
+ 
+Domain-Driven Design, 
+Internet of Things, etc
 
 ## Where is the venue?
 The venue is 5 min walk from Liverpool Street Train Station, exit through Exchange Square on the Northern side.
