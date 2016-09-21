@@ -40,7 +40,7 @@ Some people have already proposed session ideas. We'll list them here:
 * [Microservices architectures with Ruby](https://www.toptal.com/ruby/how-to-set-up-a-microservices-architecture)
 * Internet of Things with [Artoo, Ruby on Robots](http://artoo.io/)
 * [Domain-Driven Design with Ruby/Rails](http://reevoo.github.io/blog/2014/07/28/ddd-with-ruby/)
-* Object Oriented Analysis and Design in Ruby, for example, review of the [99 Bottles of OOP](http://www.sandimetz.com/99bottles) by Sandi Metz and Katrina Owen
+* Object Oriented Analysis and Design in Ruby, for example, review of the book [99 Bottles of OOP](http://www.sandimetz.com/99bottles) by Sandi Metz and Katrina Owen
 
 ## Where is the venue?
 The venue is 5 min walk from Liverpool Street Train Station, exit through Exchange Square on the Northern side.
