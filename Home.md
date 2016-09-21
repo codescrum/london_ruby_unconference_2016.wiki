@@ -34,6 +34,7 @@ Some people have already proposed session ideas. We'll list them here:
 * [The Crystal Programming Language](http://crystal-lang.org), proposed by Eleanor McHugh.
 * Understanding Ruby Code, proposed by John Cinnamond. 
 * [The Elixir Programming Language](http://elixir-lang.org/)
+* GraphQL and Rails
 * Functional programming in Ruby
 * Reactive frameworks, for example, the [Volt Framework](http://voltframework.com/)
 * Microservices architectures with Ruby
