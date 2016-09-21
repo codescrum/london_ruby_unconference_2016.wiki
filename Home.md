@@ -1,6 +1,9 @@
 # London Ruby Unconference 2016
 Welcome to the London Ruby Unconference 2016! 
 
+## Unconference Theme
+Reconnecting and reigniting the London Ruby community
+
 ## What is an Unconference anyway?
 An 'unconference' is a gathering which aims to provide an open and creative conversation on a topic of mutual interest to surface their collective knowledge, share ideas and insights, and gain a deeper understanding of the subject and the issues involved. It is unlike a normal conference is that there is no pre-planned agenda, no central organisation, no fixed speakers, and no eye-watering price tag! 
 
@@ -22,9 +25,6 @@ These aren't rules, per se, but they are things that you should expect:
 * The 'law of two feet' applies: if you're not getting or adding value at a session, _expect_ to get up and walk to a different one
 * _Expect_ to have your point-of-view challenged (respectfully)
 * _Expect_ to have to explain the 'why', and to talk about the meta around things that you may take for granted in your usual workplace/community
-
-## Unconference Theme
-Reconnecting and reigniting the London Ruby community
 
 ## What will we talk about?
 We expect to have at lest 16 sessions.
