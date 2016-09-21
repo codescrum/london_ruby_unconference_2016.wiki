@@ -32,7 +32,7 @@ We expect to have at lest 16 sessions.
 Some people have already proposed session ideas. We'll list them here:
 
 * [The Crystal Programming Language](http://crystal-lang.org), proposed by Eleanor McHugh.
-* [Understanding Ruby Code](https://www.pluralsight.com/courses/ruby-beyond-the-basics), proposed by John Cinnamond. 
+* Understanding Ruby Code, proposed by John Cinnamond. 
 * [The Elixir Programming Language](http://elixir-lang.org/)
 * [GraphQL and Rails](http://mgiroux.me/2015/getting-started-with-rails-graphql-relay/)
 * [Functional programming in Ruby](https://www.sitepoint.com/functional-programming-techniques-with-ruby-part-i/)
