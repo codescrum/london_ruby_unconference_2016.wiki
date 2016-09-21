@@ -31,17 +31,17 @@ We expect to have at lest 16 sessions.
 
 Some people have already proposed session ideas. We'll list them here:
 
-* [The Crystal Programming Language](http://crystal-lang.org), proposed by Eleanor McHugh.
-* Understanding Ruby Code, proposed by John Cinnamond. 
-* [The Elixir Programming Language](http://elixir-lang.org/)
-* [GraphQL and Rails](http://mgiroux.me/2015/getting-started-with-rails-graphql-relay/)
-* [Functional programming in Ruby](https://www.sitepoint.com/functional-programming-techniques-with-ruby-part-i/)
-* Reactive frameworks, for example, the [Volt Framework](http://voltframework.com/)
-* [Microservices architectures with Ruby](https://www.toptal.com/ruby/how-to-set-up-a-microservices-architecture)
-* Internet of Things with [Artoo, Ruby on Robots](http://artoo.io/)
-* [Domain-Driven Design with Ruby/Rails](http://reevoo.github.io/blog/2014/07/28/ddd-with-ruby/)
-* Object Oriented Analysis and Design in Ruby, for example, review of the book [99 Bottles of OOP](http://www.sandimetz.com/99bottles) by Sandi Metz and Katrina Owen
-* [Advanced shell scripting with ruby](http://www.ibmsystemsmag.com/aix/tipstechniques/systemsmanagement/ruby_shell_scripting/)
+1.  [The Crystal Programming Language](http://crystal-lang.org), proposed by Eleanor McHugh.
+2.  Understanding Ruby Code, proposed by John Cinnamond. 
+3.  [The Elixir Programming Language](http://elixir-lang.org/)
+4.  [GraphQL and Rails](http://mgiroux.me/2015/getting-started-with-rails-graphql-relay/)
+5.  [Functional programming in Ruby](https://www.sitepoint.com/functional-programming-techniques-with-ruby-part-i/)
+6.  Reactive frameworks, for example, the [Volt Framework](http://voltframework.com/)
+7.  [Microservices architectures with Ruby](https://www.toptal.com/ruby/how-to-set-up-a-microservices-architecture)
+8.  Internet of Things with [Artoo, Ruby on Robots](http://artoo.io/)
+9.  [Domain-Driven Design with Ruby/Rails](http://reevoo.github.io/blog/2014/07/28/ddd-with-ruby/)
+10. Object Oriented Analysis and Design in Ruby, for example, review of the book [99 Bottles of OOP](http://www.sandimetz.com/99bottles) by Sandi Metz and Katrina Owen
+11. [Advanced shell scripting with ruby](http://www.ibmsystemsmag.com/aix/tipstechniques/systemsmanagement/ruby_shell_scripting/)
 
 ## Where is the venue?
 The venue is 5 min walk from Liverpool Street Train Station, exit through Exchange Square on the Northern side.
