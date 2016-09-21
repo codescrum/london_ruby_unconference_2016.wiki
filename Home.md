@@ -34,12 +34,12 @@ Some people have already proposed session ideas. We'll list them here:
 * [The Crystal Programming Language](http://crystal-lang.org), proposed by Eleanor McHugh.
 * Understanding Ruby Code, proposed by John Cinnamond. 
 * [The Elixir Programming Language](http://elixir-lang.org/)
-* GraphQL and Rails
-* Functional programming in Ruby
+* [GraphQL and Rails](http://mgiroux.me/2015/getting-started-with-rails-graphql-relay/)
+* [Functional programming in Ruby](https://www.sitepoint.com/functional-programming-techniques-with-ruby-part-i/)
 * Reactive frameworks, for example, the [Volt Framework](http://voltframework.com/)
-* Microservices architectures with Ruby
-* Internet of Things with Ruby
-* Domain-Driven Design with Ruby
+* [Microservices architectures with Ruby](https://www.toptal.com/ruby/how-to-set-up-a-microservices-architecture)
+* Internet of Things with [Artoo, Ruby on Robots](http://artoo.io/)
+* [Domain-Driven Design with Ruby/Rails](http://reevoo.github.io/blog/2014/07/28/ddd-with-ruby/)
 
 ## Where is the venue?
 The venue is 5 min walk from Liverpool Street Train Station, exit through Exchange Square on the Northern side.
