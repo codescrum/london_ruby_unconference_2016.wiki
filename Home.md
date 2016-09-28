@@ -52,15 +52,7 @@ The venue is 2 min walk from Holborn Tube Station.
 
 The address is:
 
-[The Hackney House](https://goo.gl/maps/cFibehf5Q9t),
-
-6th Floor
-
-New Penderel House
-
-283-288 High Holborn
-
-WC1V 7HP
+[New Penderel House] (https://goo.gl/maps/cFibehf5Q9t), 6th Floor, 283-288 High Holborn, WC1V 7HP
 
 ## Event Schedule
 
