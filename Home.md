@@ -46,7 +46,7 @@ Some people have already proposed session ideas. We'll list them here:
 ## When and Where is the venue?
 The unconference is on Saturday, the 22nd of October 2016.
 
-It is on a Saturday so that everyone can attend.
+It is on a Saturday so that everyone can attend!
 
 The venue is 2 min walk from Holborn Tube Station.
 
