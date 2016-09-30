@@ -38,7 +38,7 @@ Some people have already proposed session ideas. We'll list them here:
 5.  [Functional programming in Ruby](https://www.sitepoint.com/functional-programming-techniques-with-ruby-part-i/)
 6.  Reactive frameworks, for example, the [Volt Framework](http://voltframework.com/)
 7.  [Microservices architectures with Ruby](https://www.toptal.com/ruby/how-to-set-up-a-microservices-architecture)
-8.  Internet of Things with [Artoo, Ruby on Robots](http://artoo.io/)
+8.  Internet of Things and Sensors, to be led by Ju Liu.
 9.  [Domain-Driven Design with Ruby/Rails](http://reevoo.github.io/blog/2014/07/28/ddd-with-ruby/)
 10. Object Oriented Analysis and Design in Ruby, for example, review of the book [99 Bottles of OOP](http://www.sandimetz.com/99bottles) by Sandi Metz and Katrina Owen
 11. [Advanced shell scripting with ruby](http://www.ibmsystemsmag.com/aix/tipstechniques/systemsmanagement/ruby_shell_scripting/)
