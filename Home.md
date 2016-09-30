@@ -82,7 +82,7 @@ The suggested schedule is:
 
 ## Social Networks?
 
-Use the twitter tag #lrun for tweets related to the unconference.
+Use the twitter name [@rubyunconf](https://twitter.com/rubyunconf) and tag #lrun and  for tweets related to the unconference.
 
 ## Do you have a code of conduct?
 
