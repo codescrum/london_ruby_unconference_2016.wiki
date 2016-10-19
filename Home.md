@@ -27,7 +27,7 @@ These aren't rules, per se, but they are things that you should expect:
 * _Expect_ to have to explain the 'why', and to talk about the meta around things that you may take for granted in your usual workplace/community
 
 ## What will we talk about?
-We expect to have at lest 16 sessions.
+We expect to have at least 16 sessions.
 
 Some people have already proposed session ideas. We'll list them here:
 
